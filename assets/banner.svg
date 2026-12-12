@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#050507"/><stop offset="100%" stop-color="#07131B"/></linearGradient>
+    <radialGradient id="g" cx="80%" cy="25%" r="50%"><stop offset="0%" stop-color="#00D4FF" stop-opacity="0.24"/><stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/></radialGradient>
+    <pattern id="d" width="36" height="36" patternUnits="userSpaceOnUse"><rect x="8" y="8" width="1.7" height="1.7" fill="#1C1C24"/></pattern>
+  </defs>
+  <rect width="1200" height="310" rx="18" fill="url(#bg)"/><rect width="1200" height="310" rx="18" fill="url(#d)"/><rect width="1200" height="310" rx="18" fill="url(#g)"/>
+  <rect x="1" y="1" width="1198" height="308" rx="17" fill="none" stroke="#22222C" stroke-width="1.5"/>
+  <rect x="935" y="62" width="3" height="3" fill="#00D4FF"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="2.5s" repeatCount="indefinite"/></rect>
+  <rect x="1075" y="142" width="2.5" height="2.5" fill="#FFFFFF"><animate attributeName="opacity" values="0.06;0.75;0.06" dur="3.4s" begin="0.7s" repeatCount="indefinite"/></rect>
+  <rect x="895" y="232" width="3" height="3" fill="#2DD4BF"><animate attributeName="opacity" values="0.1;0.85;0.1" dur="3.1s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <g transform="translate(80, 90)">
+    <rect width="128" height="128" rx="28" fill="#0D0E14" stroke="#2E3F50" stroke-width="2"/>
+    <path d="M36 46 L56 64 L36 82 M66 82 H94" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="92" cy="46" r="7" fill="#00D4FF"/>
+  </g>
+  <text x="242" y="144" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">ai-dev-skills.</text>
+  <text x="244" y="184" fill="#9A9AA8" font-family="'Segoe UI', sans-serif" font-size="20">Production-tested Agent Skills (SKILL.md) &amp; universal CLI installer for AI coding agents.</text>
+  <g transform="translate(244, 208)">
+    <rect width="124" height="30" rx="15" fill="#FFFFFF"/><text x="62" y="20" text-anchor="middle" fill="#050507" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">10 Pro Skills</text>
+    <rect x="136" width="138" height="30" rx="15" fill="#111117" stroke="#282834"/><text x="205" y="20" text-anchor="middle" fill="#00D4FF" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Claude · Cursor</text>
+    <rect x="286" width="166" height="30" rx="15" fill="#111117" stroke="#282834"/><text x="369" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Antigravity · Codex</text>
+    <rect x="464" width="122" height="30" rx="15" fill="#111117" stroke="#282834"/><text x="525" y="20" text-anchor="middle" fill="#2DD4BF" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">1-Command CLI</text>
+  </g>
+</svg>
